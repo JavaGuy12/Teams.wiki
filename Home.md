@@ -11,5 +11,5 @@ Hello, and welcome to the Teams Wiki. Teams is a Bukkit/Spigot Plugin created ag
 **PERMISSIONS:**
 none
 
-**IF I HAVE AN ERROR:**
+**IF YOU HAVE AN ERROR:**
 Make an issue on GitHub.
